@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.37.1](https://github.com/wundergraph/graphql-go-tools/compare/v2.37.0...v2.37.1) (2026-12-16)
+
+
+### Bug Fixes
+
+* **tokenizer:** reset field count outside selection sets only ([#1889](https://github.com/wundergraph/graphql-go-tools/issues/1889)) ([e377d59](https://github.com/wundergraph/graphql-go-tools/commit/e377d59a29891ba74a5628666a870ad5ec8c0b1b))
+
 ## [2.37.0](https://github.com/wundergraph/graphql-go-tools/compare/v2.36.4...v2.37.0) (2026-12-16)
 
 
